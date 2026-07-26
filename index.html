@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Municipal Street Light Fault Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>💡 Municipal Street Light Fault Tracker</h1>
+    <p>Register, Track and Monitor Street Light Complaints</p>
+</header>
+
+<div class="dashboard">
+
+    <div class="card total">
+        <h3>Total Faults</h3>
+        <h2 id="totalFaults">0</h2>
+    </div>
+
+    <div class="card pending">
+        <h3>Pending</h3>
+        <h2 id="pendingFaults">0</h2>
+    </div>
+
+    <div class="card progress">
+        <h3>In Progress</h3>
+        <h2 id="progressFaults">0</h2>
+    </div>
+
+    <div class="card repaired">
+        <h3>Repaired</h3>
+        <h2 id="repairedFaults">0</h2>
+    </div>
+
+</div>
+
+<div class="controls">
+
+    <input
+        type="text"
+        id="search"
+        aria-label="Search by fault ID, pole ID, street or fault type"
+        placeholder="🔍 Search by Pole ID or Street">
+
+    <select id="statusFilter" aria-label="Filter by status">
+        <option value="">All Status</option>
+        <option value="Pending">Pending</option>
+        <option value="In Progress">In Progress</option>
+        <option value="Repaired">Repaired</option>
+    </select>
+
+    <select id="wardFilter" aria-label="Filter by ward">
+        <option value="">All Wards</option>
+        <option value="Ward 1">Ward 1</option>
+        <option value="Ward 2">Ward 2</option>
+        <option value="Ward 3">Ward 3</option>
+        <option value="Ward 4">Ward 4</option>
+        <option value="Ward 5">Ward 5</option>
+        <option value="Ward 6">Ward 6</option>
+    </select>
+
+</div>
+
+<p id="recordCount" aria-live="polite">Showing 0 Records</p>
+
+<div class="table-container">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Fault ID</th>
+<th>Pole ID</th>
+<th>Ward</th>
+<th>Street</th>
+<th>Fault Type</th>
+<th>Status</th>
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="tableBody">
+
+<tr>
+
+<td colspan="7">
+
+Loading Data...
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+<!-- Detail Popup -->
+
+<div id="popup" class="popup" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
+
+<div class="popup-content">
+
+<span id="close" role="button" tabindex="0" aria-label="Close details popup">&times;</span>
+
+<h2 id="popupTitle">Street Light Complaint Details</h2>
+
+<div id="details"></div>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>
+
+SIH 2026 | Municipal Street Light Fault Register &amp; Repair Tracker
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

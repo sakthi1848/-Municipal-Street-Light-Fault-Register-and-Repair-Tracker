@@ -1,0 +1,402 @@
+[
+  {
+    "fault_id": "F001",
+    "pole_id": "P1001",
+    "ward": "Ward 1",
+    "street": "Anna Street",
+    "reported_date": "2026-07-01",
+    "fault_type": "Bulb Failure",
+    "status": "Pending",
+    "repaired_date": null
+  },
+  {
+    "fault_id": "F002",
+    "pole_id": "P1002",
+    "ward": "Ward 1",
+    "street": "Anna Nagar Street",
+    "reported_date": "2026-07-02",
+    "fault_type": "Cable Fault",
+    "status": "Repaired",
+    "repaired_date": "2026-07-05"
+  },
+  {
+    "fault_id": "F003",
+    "pole_id": "P1003",
+    "ward": "Ward 2",
+    "street": "Gandhi Road",
+    "reported_date": "2026-07-03",
+    "fault_type": "Fuse Problem",
+    "status": "In Progress",
+    "repaired_date": null
+  },
+  {
+    "fault_id": "F004",
+    "pole_id": "P1004",
+    "ward": "Ward 3",
+    "street": "Nehru Street",
+    "reported_date": "2026-07-04",
+    "fault_type": "Pole Damage",
+    "status": "Pending",
+    "repaired_date": null
+  },
+  {
+    "fault_id": "F005",
+    "pole_id": "P1005",
+    "ward": "Ward 2",
+    "street": "Market Road",
+    "reported_date": "2026-07-05",
+    "fault_type": "Switch Failure",
+    "status": "Repaired",
+    "repaired_date": "2026-07-08"
+  },
+  {
+    "fault_id": "F006",
+    "pole_id": "P1006",
+    "ward": "Ward 4",
+    "street": "Temple Street",
+    "reported_date": "2026-07-06",
+    "fault_type": "Bulb Failure",
+    "status": "Pending",
+    "repaired_date": null
+  },
+  {
+    "fault_id": "F007",
+    "pole_id": "P1007",
+    "ward": "Ward 4",
+    "street": "Lake View",
+    "reported_date": "2026-07-07",
+    "fault_type": "Cable Fault",
+    "status": "In Progress",
+    "repaired_date": null
+  },
+  {
+    "fault_id": "F008",
+    "pole_id": "P1008",
+    "ward": "Ward 5",
+    "street": "Railway Road",
+    "reported_date": "2026-07-08",
+    "fault_type": "Bulb Failure",
+    "status": "Repaired",
+    "repaired_date": "2026-07-10"
+  },
+  {
+    "fault_id": "F009",
+    "pole_id": "P1009",
+    "ward": "Ward 5",
+    "street": "Church Street",
+    "reported_date": "2026-07-09",
+    "fault_type": "Pole Damage",
+    "status": "Pending",
+    "repaired_date": null
+  },
+  {
+    "fault_id": "F010",
+    "pole_id": "P1010",
+    "ward": "Ward 1",
+    "street": "Bus Stand Road",
+    "reported_date": "2026-07-10",
+    "fault_type": "Fuse Problem",
+    "status": "Repaired",
+    "repaired_date": "2026-07-12"
+  },
+  {
+    "fault_id": "F011",
+    "pole_id": "P1011",
+    "ward": "Ward 2",
+    "street": "College Road",
+    "reported_date": "2026-07-11",
+    "fault_type": "Bulb Failure",
+    "status": "Pending",
+    "repaired_date": null
+  },
+  {
+    "fault_id": "F012",
+    "pole_id": "P1012",
+    "ward": "Ward 3",
+    "street": "Main Bazaar",
+    "reported_date": "2026-07-12",
+    "fault_type": "Switch Failure",
+    "status": "In Progress",
+    "repaired_date": null
+  },
+  {
+    "fault_id": "F013",
+    "pole_id": "P1013",
+    "ward": "Ward 4",
+    "street": "Hospital Road",
+    "reported_date": "2026-07-13",
+    "fault_type": "Cable Fault",
+    "status": "Pending",
+    "repaired_date": null
+  },
+  {
+    "fault_id": "F014",
+    "pole_id": "P1014",
+    "ward": "Ward 5",
+    "street": "River Street",
+    "reported_date": "2026-07-14",
+    "fault_type": "Bulb Failure",
+    "status": "Repaired",
+    "repaired_date": "2026-07-18"
+  },
+  {
+    "fault_id": "F015",
+    "pole_id": "P1015",
+    "ward": "Ward 2",
+    "street": "East Street",
+    "reported_date": "2026-07-15",
+    "fault_type": "Pole Damage",
+    "status": "Pending",
+    "repaired_date": null
+  },
+  {
+    "fault_id": "F016",
+    "pole_id": "P1016",
+    "ward": "Ward 3",
+    "street": "West Street",
+    "reported_date": "2026-07-16",
+    "fault_type": "Bulb Failure",
+    "status": "Repaired",
+    "repaired_date": "2026-07-20"
+  },
+  {
+    "fault_id": "F017",
+    "pole_id": "P1017",
+    "ward": "Ward 4",
+    "street": "North Street",
+    "reported_date": "2026-07-17",
+    "fault_type": null,
+    "status": "Pending",
+    "repaired_date": null
+  },
+  {
+    "fault_id": "F018",
+    "pole_id": "P1018",
+    "ward": "Ward 5",
+    "street": "South Street",
+    "reported_date": "2026-07-18",
+    "fault_type": "Cable Fault",
+    "status": "In Progress",
+    "repaired_date": null
+  },
+  {
+    "fault_id": "F019",
+    "pole_id": "P1019",
+    "ward": "Ward 1",
+    "street": "Park Road",
+    "reported_date": "2026-07-19",
+    "fault_type": "Switch Failure",
+    "status": "Pending",
+    "repaired_date": null
+  },
+  {
+    "fault_id": "F020",
+    "pole_id": "P9999",
+    "ward": "Ward 6",
+    "street": "Old Mill Road",
+    "reported_date": "2026-07-20",
+    "fault_type": "Bulb Failure",
+    "status": "Pending",
+    "repaired_date": null
+  },
+  {
+    "fault_id": "F021",
+    "pole_id": "P1020",
+    "ward": "Ward 2",
+    "street": "School Road",
+    "reported_date": "2026-07-21",
+    "fault_type": "Bulb Failure",
+    "status": "Pending",
+    "repaired_date": null
+  },
+  {
+    "fault_id": "F022",
+    "pole_id": "P1021",
+    "ward": "Ward 3",
+    "street": "Station Road",
+    "reported_date": "2026-07-22",
+    "fault_type": "Cable Fault",
+    "status": "Repaired",
+    "repaired_date": "2026-07-25"
+  },
+  {
+    "fault_id": "F023",
+    "pole_id": "P1022",
+    "ward": "Ward 4",
+    "street": "Anna Street",
+    "reported_date": "2026-07-23",
+    "fault_type": "Fuse Problem",
+    "status": "In Progress",
+    "repaired_date": null
+  },
+  {
+    "fault_id": "F024",
+    "pole_id": "P1023",
+    "ward": "Ward 5",
+    "street": "Temple Street",
+    "reported_date": "2026-07-24",
+    "fault_type": "Bulb Failure",
+    "status": "Pending",
+    "repaired_date": null
+  },
+  {
+    "fault_id": "F025",
+    "pole_id": "P1024",
+    "ward": "Ward 1",
+    "street": "Market Road",
+    "reported_date": "2026-07-25",
+    "fault_type": "Pole Damage",
+    "status": "Repaired",
+    "repaired_date": "2026-07-28"
+  },
+  {
+    "fault_id": "F026",
+    "pole_id": "P1025",
+    "ward": "Ward 2",
+    "street": "College Road",
+    "reported_date": "2026-07-26",
+    "fault_type": "Switch Failure",
+    "status": "Pending",
+    "repaired_date": null
+  },
+  {
+    "fault_id": "F027",
+    "pole_id": "P1026",
+    "ward": "Ward 3",
+    "street": "River Street",
+    "reported_date": "2026-07-27",
+    "fault_type": "Bulb Failure",
+    "status": "In Progress",
+    "repaired_date": null
+  },
+  {
+    "fault_id": "F028",
+    "pole_id": "P1027",
+    "ward": "Ward 4",
+    "street": "Hospital Road",
+    "reported_date": "2026-07-28",
+    "fault_type": "Cable Fault",
+    "status": "Pending",
+    "repaired_date": null
+  },
+  {
+    "fault_id": "F029",
+    "pole_id": "P1028",
+    "ward": "Ward 5",
+    "street": "East Street",
+    "reported_date": "2026-07-29",
+    "fault_type": "Fuse Problem",
+    "status": "Repaired",
+    "repaired_date": "2026-08-01"
+  },
+  {
+    "fault_id": "F030",
+    "pole_id": "P1029",
+    "ward": "Ward 1",
+    "street": "West Street",
+    "reported_date": "2026-07-30",
+    "fault_type": "Bulb Failure",
+    "status": "Pending",
+    "repaired_date": null
+  },
+  {
+    "fault_id": "F031",
+    "pole_id": "P1030",
+    "ward": "Ward 2",
+    "street": "North Street",
+    "reported_date": "2026-07-31",
+    "fault_type": "Pole Damage",
+    "status": "In Progress",
+    "repaired_date": null
+  },
+  {
+    "fault_id": "F032",
+    "pole_id": "P1031",
+    "ward": "Ward 3",
+    "street": "South Street",
+    "reported_date": "2026-08-01",
+    "fault_type": "Switch Failure",
+    "status": "Pending",
+    "repaired_date": null
+  },
+  {
+    "fault_id": "F033",
+    "pole_id": "P1032",
+    "ward": "Ward 4",
+    "street": "Bus Stand Road",
+    "reported_date": "2026-08-02",
+    "fault_type": "Bulb Failure",
+    "status": "Repaired",
+    "repaired_date": "2026-08-05"
+  },
+  {
+    "fault_id": "F034",
+    "pole_id": "P1033",
+    "ward": "Ward 5",
+    "street": "Church Street",
+    "reported_date": "2026-08-03",
+    "fault_type": "Cable Fault",
+    "status": "Pending",
+    "repaired_date": null
+  },
+  {
+    "fault_id": "F035",
+    "pole_id": "P1034",
+    "ward": "Ward 1",
+    "street": "Park Road",
+    "reported_date": "2026-08-04",
+    "fault_type": "Bulb Failure",
+    "status": "In Progress",
+    "repaired_date": null
+  },
+  {
+    "fault_id": "F036",
+    "pole_id": "P1035",
+    "ward": "Ward 2",
+    "street": "Main Bazaar",
+    "reported_date": "2026-08-05",
+    "fault_type": "Pole Damage",
+    "status": "Pending",
+    "repaired_date": null
+  },
+  {
+    "fault_id": "F037",
+    "pole_id": "P1036",
+    "ward": "Ward 3",
+    "street": "Nehru Street",
+    "reported_date": "2026-08-06",
+    "fault_type": "Fuse Problem",
+    "status": "Repaired",
+    "repaired_date": "2026-08-08"
+  },
+  {
+    "fault_id": "F038",
+    "pole_id": "P1037",
+    "ward": "Ward 4",
+    "street": "Lake View",
+    "reported_date": "2026-08-07",
+    "fault_type": "Bulb Failure",
+    "status": "Pending",
+    "repaired_date": null
+  },
+  {
+    "fault_id": "F039",
+    "pole_id": "P1038",
+    "ward": "Ward 5",
+    "street": "School Road",
+    "reported_date": "2026-08-08",
+    "fault_type": "Cable Fault",
+    "status": "In Progress",
+    "repaired_date": null
+  },
+  {
+    "fault_id": "F040",
+    "pole_id": "P1039",
+    "ward": "Ward 6",
+    "street": "Industrial Area",
+    "reported_date": "2026-08-09",
+    "fault_type": "Switch Failure",
+    "status": "Pending",
+    "repaired_date": null
+  }
+]
