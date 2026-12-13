@@ -26,6 +26,16 @@ function display(value, fallback = "Not Available") {
     return (value === null || value === undefined || value === "") ? fallback : value;
 }
 
+// Escape HTML special characters before inserting JSON values into markup
+function escapeHTML(value) {
+    return String(value)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+}
+
 // Load JSON Data
 tableBody.innerHTML = `
     <tr>
@@ -115,6 +125,8 @@ function displayData(data){
         return;
     }
 
+    let rowsHTML = "";
+
     data.forEach(item => {
 
         let statusClass = "";
@@ -128,28 +140,31 @@ function displayData(data){
         else if (item.status === "Repaired")
             statusClass = "repaired-text";
 
-        tableBody.innerHTML += `
+        const safeFaultId = escapeHTML(item.fault_id ?? "");
+
+        rowsHTML += `
 
         <tr>
 
-        <td data-label="Fault ID">${display(item.fault_id)}</td>
+        <td data-label="Fault ID">${escapeHTML(display(item.fault_id))}</td>
 
-        <td data-label="Pole ID">${display(item.pole_id)}</td>
+        <td data-label="Pole ID">${escapeHTML(display(item.pole_id))}</td>
 
-        <td data-label="Ward">${display(item.ward)}</td>
+        <td data-label="Ward">${escapeHTML(display(item.ward))}</td>
 
-        <td data-label="Street">${display(item.street)}</td>
+        <td data-label="Street">${escapeHTML(display(item.street))}</td>
 
-        <td data-label="Fault Type">${display(item.fault_type)}</td>
+        <td data-label="Fault Type">${escapeHTML(display(item.fault_type))}</td>
 
         <td data-label="Status" class="${statusClass}">
-        ${statusLabel(item.status)}
+        ${escapeHTML(statusLabel(item.status))}
         </td>
 
         <td data-label="Action">
 
         <button
-        onclick="viewDetails('${item.fault_id}')">
+        type="button"
+        onclick="viewDetails('${safeFaultId}')">
 
         View
 
@@ -162,6 +177,8 @@ function displayData(data){
         `;
 
     });
+
+    tableBody.innerHTML = rowsHTML;
 
 }
 
@@ -238,13 +255,17 @@ function resetFilters(){
 
 
 // Optional Keyboard Shortcut
-// Press ESC to clear search
+// Press ESC to close open popup first, or clear search when popup is closed
 
 document.addEventListener("keydown", function(e){
 
     if (e.key === "Escape"){
 
-        resetFilters();
+        if (popup.style.display === "block") {
+            popup.style.display = "none";
+        } else {
+            resetFilters();
+        }
 
     }
 
@@ -268,19 +289,23 @@ function viewDetails(faultId){
     // TOOK to repair (reported -> repaired). If it's still open, it's
     // the number of days it has been outstanding (reported -> today).
     let reported = new Date(item.reported_date);
-    let daysOutstanding = null;
+    let daysOutstanding = 0;
     let daysLabel = "Days Outstanding";
 
-    if (item.status === "Repaired" && item.repaired_date) {
+    if (Number.isNaN(reported.getTime())) {
+        daysOutstanding = "N/A";
+    } else if (item.status === "Repaired" && item.repaired_date) {
 
         let repaired = new Date(item.repaired_date);
-        daysOutstanding = Math.floor((repaired - reported) / (1000 * 60 * 60 * 24));
+        daysOutstanding = Number.isNaN(repaired.getTime())
+            ? "N/A"
+            : Math.max(0, Math.floor((repaired - reported) / (1000 * 60 * 60 * 24)));
         daysLabel = "Days Taken to Repair";
 
     } else {
 
         let today = new Date();
-        daysOutstanding = Math.floor((today - reported) / (1000 * 60 * 60 * 24));
+        daysOutstanding = Math.max(0, Math.floor((today - reported) / (1000 * 60 * 60 * 24)));
         daysLabel = "Days Outstanding";
 
     }
@@ -314,7 +339,7 @@ function viewDetails(faultId){
         related.forEach(r => {
 
             relatedHTML +=
-            `<li>${display(r.fault_id)} - ${display(r.street)}</li>`;
+            `<li>${escapeHTML(display(r.fault_id))} - ${escapeHTML(display(r.street))}</li>`;
 
         });
 
@@ -327,32 +352,32 @@ function viewDetails(faultId){
     `
     <div class="days">
 
-        ${daysLabel}
+        ${escapeHTML(daysLabel)}
 
         <br>
 
-        ${daysOutstanding} Days
+        ${daysOutstanding === "N/A" ? "N/A" : `${daysOutstanding} Days`}
 
     </div>
 
     <div class="detail">
 
-        <p><b>Fault ID :</b> ${display(item.fault_id)}</p>
+        <p><b>Fault ID :</b> ${escapeHTML(display(item.fault_id))}</p>
 
-        <p><b>Pole ID :</b> ${display(item.pole_id)}</p>
+        <p><b>Pole ID :</b> ${escapeHTML(display(item.pole_id))}</p>
 
-        <p><b>Ward :</b> ${display(item.ward)}</p>
+        <p><b>Ward :</b> ${escapeHTML(display(item.ward))}</p>
 
-        <p><b>Street :</b> ${display(item.street)}</p>
+        <p><b>Street :</b> ${escapeHTML(display(item.street))}</p>
 
-        <p><b>Reported Date :</b> ${display(item.reported_date)}</p>
+        <p><b>Reported Date :</b> ${escapeHTML(display(item.reported_date))}</p>
 
-        <p><b>Fault Type :</b> ${display(item.fault_type)}</p>
+        <p><b>Fault Type :</b> ${escapeHTML(display(item.fault_type))}</p>
 
-        <p><b>Status :</b> ${statusLabel(item.status)}</p>
+        <p><b>Status :</b> ${escapeHTML(statusLabel(item.status))}</p>
 
         <p><b>Repair Date :</b>
-        ${display(item.repaired_date, "Not Repaired Yet")}
+        ${escapeHTML(display(item.repaired_date, "Not Repaired Yet"))}
         </p>
 
         <hr>
@@ -383,6 +408,15 @@ closeBtn.onclick = function(){
     popup.style.display = "none";
 
 }
+
+closeBtn.addEventListener("keydown", function(e){
+
+    if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        popup.style.display = "none";
+    }
+
+});
 
 
 // Close when clicking outside popup
